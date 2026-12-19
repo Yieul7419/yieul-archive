@@ -19,7 +19,7 @@ A personal archive for documenting my Python fundamentals and problem-solving pr
 - [x] Input validation & exception handling (`try` / `except ValueError`)
 
 #### Stage 2: Data Structures & Manipulation
-- [ ] Dictionaries, tuples, and sets (data structure basics)
+- [x] Dictionaries, tuples, and sets (data structure basics)
 - [ ] String manipulation, slicing, and formatting (`f-strings`, `.split()`, `.join()`)
 - [ ] List/dict comprehensions and sorting (`sorted`, `lambda` basics)
 
